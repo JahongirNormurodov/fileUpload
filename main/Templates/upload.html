@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>File Yuklash</title></head>
+<body>
+    <h1>Fayl yuklang</h1>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Yuklash</button>
+    </form>
+</body>
+</html>
